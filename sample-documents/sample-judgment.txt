@@ -1,0 +1,64 @@
+IN THE SUPREME COURT OF INDIA
+CIVIL APPEAL NO. 1234 OF 2024
+
+TechStart Innovations Pvt. Ltd.                    ... Appellant
+vs.
+DataCorp Solutions Limited                          ... Respondent
+
+BEFORE: Hon'ble Justice Rajesh Kumar and Hon'ble Justice Priya Sharma
+
+DATE OF JUDGMENT: March 15, 2025
+
+JUDGMENT
+
+1. BACKGROUND
+
+This appeal arises from the judgment dated September 10, 2024, passed by the High Court of Delhi in Civil Suit No. 567 of 2023. The appellant, TechStart Innovations Pvt. Ltd., has challenged the order dismissing their claim for breach of a technology licensing agreement.
+
+2. FACTS OF THE CASE
+
+2.1 The appellant entered into a Technology Licensing Agreement dated January 5, 2022, with the respondent, DataCorp Solutions Limited, for the use of proprietary AI software algorithms.
+
+2.2 Under the agreement, the respondent was granted a non-exclusive license to use the appellant's technology for a period of three years, with a licensing fee of INR 50,00,000 per annum.
+
+2.3 The appellant alleged that the respondent sublicensed the technology to third parties without authorization, in violation of Clause 7.2 of the agreement.
+
+2.4 The respondent denied these allegations, claiming that the technology sharing was within the scope of "internal use" as defined in the agreement.
+
+3. LEGAL ISSUES
+
+3.1 Whether the respondent's sharing of licensed technology with affiliated companies constitutes sublicensing under the agreement?
+
+3.2 Whether the definition of "internal use" in the agreement encompasses use by wholly-owned subsidiaries?
+
+3.3 Whether the appellant is entitled to damages for breach of the licensing agreement?
+
+4. ARGUMENTS
+
+4.1 The appellant argued that Clause 7.2 explicitly prohibits any form of sublicensing without prior written consent, and sharing technology with affiliated companies amounts to sublicensing.
+
+4.2 The respondent contended that the definition of "internal use" in Clause 2.1 should be interpreted broadly to include subsidiaries and affiliated entities.
+
+5. ANALYSIS AND DECISION
+
+5.1 This Court finds that the language of Clause 7.2 is clear and unambiguous. The prohibition against sublicensing applies to all third parties, including affiliated companies.
+
+5.2 The definition of "internal use" in Clause 2.1 does not explicitly include subsidiaries. Following the principle of contra proferentem, ambiguous terms should be construed against the drafter (respondent).
+
+5.3 Relying on the precedent set in ABC Corp v. XYZ Ltd. (2020) 5 SCC 123, this Court holds that technology licensing agreements must be strictly construed.
+
+6. VERDICT
+
+6.1 The appeal is ALLOWED. The judgment of the High Court is SET ASIDE.
+
+6.2 The respondent, DataCorp Solutions Limited, is directed to pay damages of INR 1,50,00,000 to the appellant for breach of the licensing agreement.
+
+6.3 The respondent shall cease all unauthorized sublicensing within thirty (30) days of this judgment.
+
+6.4 Each party shall bear their own costs.
+
+Sd/-
+Justice Rajesh Kumar
+
+Sd/-
+Justice Priya Sharma

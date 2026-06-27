@@ -1,0 +1,95 @@
+SERVICES AGREEMENT
+
+This Services Agreement ("Agreement") is entered into as of January 15, 2025 ("Effective Date"), by and between:
+
+Party A: TechSolutions Inc., a corporation organized under the laws of the State of California, with its principal office at 100 Innovation Drive, San Jose, CA 95134 ("Service Provider")
+
+AND
+
+Party B: GlobalCorp Ltd., a company incorporated under the laws of England and Wales, with its registered office at 50 Tech Lane, London EC2A 1NT, United Kingdom ("Client")
+
+COLLECTIVELY referred to as the "Parties" and individually as a "Party."
+
+1. SCOPE OF SERVICES
+
+1.1 The Service Provider agrees to provide software development, maintenance, and consulting services as described in Exhibit A attached hereto ("Services").
+
+1.2 The Services shall commence on the Effective Date and continue for an initial term of twelve (12) months ("Initial Term").
+
+2. PAYMENT TERMS
+
+2.1 The Client shall pay the Service Provider a monthly fee of $25,000 USD ("Service Fee") for the Services rendered.
+
+2.2 Payment shall be made within thirty (30) days of receipt of a valid invoice from the Service Provider.
+
+2.3 Late payments shall accrue interest at the rate of 1.5% per month on the outstanding amount.
+
+2.4 All fees are exclusive of applicable taxes, which shall be borne by the Client.
+
+3. CONFIDENTIALITY
+
+3.1 Each Party agrees to maintain the confidentiality of all Confidential Information received from the other Party.
+
+3.2 "Confidential Information" means all non-public information, whether written, oral, or in electronic form, that is designated as confidential or that reasonably should be understood to be confidential.
+
+3.3 The obligations of confidentiality shall survive the termination of this Agreement for a period of three (3) years.
+
+3.4 Exceptions to confidentiality obligations include information that: (a) is or becomes publicly available without breach; (b) was already known to the receiving Party; (c) is independently developed; or (d) is required to be disclosed by law.
+
+4. TERMINATION
+
+4.1 Either Party may terminate this Agreement with sixty (60) days' prior written notice to the other Party.
+
+4.2 Either Party may terminate this Agreement immediately upon written notice if the other Party: (a) commits a material breach that is not cured within thirty (30) days; (b) becomes insolvent or files for bankruptcy; or (c) violates the confidentiality provisions of Section 3.
+
+4.3 Upon termination, all outstanding fees shall become immediately due and payable.
+
+5. LIABILITY
+
+5.1 The total aggregate liability of the Service Provider under this Agreement shall not exceed the total fees paid by the Client in the twelve (12) months preceding the claim.
+
+5.2 Neither Party shall be liable for any indirect, incidental, special, consequential, or punitive damages.
+
+5.3 The limitations in this section shall not apply to breaches of confidentiality, willful misconduct, or gross negligence.
+
+6. NON-COMPETE
+
+6.1 During the term of this Agreement and for a period of twelve (12) months thereafter, the Service Provider agrees not to directly or indirectly provide similar services to any direct competitor of the Client identified in Exhibit B.
+
+6.2 This non-compete obligation is limited to the geographic regions where the Client actively conducts business.
+
+7. ARBITRATION
+
+7.1 Any dispute arising out of or relating to this Agreement shall be resolved through binding arbitration in accordance with the rules of the American Arbitration Association (AAA).
+
+7.2 The arbitration shall take place in San Francisco, California, and shall be conducted in English.
+
+7.3 The arbitral award shall be final and binding on both Parties and may be entered as a judgment in any court of competent jurisdiction.
+
+8. RENEWAL
+
+8.1 This Agreement shall automatically renew for successive one-year periods unless either Party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+8.2 The Service Fee may be adjusted by no more than 5% upon each renewal.
+
+9. GENERAL PROVISIONS
+
+9.1 This Agreement constitutes the entire agreement between the Parties and supersedes all prior negotiations, representations, and agreements.
+
+9.2 This Agreement shall be governed by and construed in accordance with the laws of the State of California.
+
+9.3 Neither Party may assign this Agreement without the prior written consent of the other Party.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the date first written above.
+
+_________________________
+For TechSolutions Inc.
+Name: John Smith
+Title: CEO
+Date: January 15, 2025
+
+_________________________
+For GlobalCorp Ltd.
+Name: Sarah Johnson
+Title: Managing Director
+Date: January 15, 2025
